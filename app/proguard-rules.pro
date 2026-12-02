@@ -1,0 +1,6 @@
+-keep class com.example.IShellService { *; }
+-keep class com.example.IShellService$** { *; }
+-keep class com.example.shizuku.ShellUserService { *; }
+-keepclassmembers class com.example.shizuku.ShellUserService { *; }
+-keep class rikka.shizuku.** { *; }
+-dontwarn rikka.shizuku.**
